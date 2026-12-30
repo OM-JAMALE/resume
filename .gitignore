@@ -1,0 +1,8 @@
+.venv/
+.vscode/
+screenshots-*.png
+resume-download-test.pdf
+lighthouse-*.json
+node_modules/
+.DS_Store
+Thumbs.db
