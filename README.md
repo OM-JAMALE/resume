@@ -1,16 +1,17 @@
 # Om Jamale Resume Website
 
 A fast, mobile-friendly static resume site for Om Jamale.
+URL `https://om-jamale.github.io/resume/`.
 
 ## Local preview
 
 From the project directory, run:
-
+URL :
 ```sh
 python -m http.server 8000
 ```
 
-Open `http://localhost:8000`.
+Open `http://localhost:80`.
 
 ## Content
 
